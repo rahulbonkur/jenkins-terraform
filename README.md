@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-cover.svg" width="100%" alt="PIPELINE / ORCHESTRATION — DELIVERY ENGINEERING"/>
+<img src="./assets/project-cover.gif" width="100%" alt="PIPELINE / ORCHESTRATION — DELIVERY ENGINEERING"/>
 
 [ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/jenkins-terraform) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
@@ -87,6 +87,6 @@ Maintained by **Rahul Bonkur**.
 
 <div align="center">
 
-<img src="./assets/project-footer.svg" width="100%" alt="DELIVERY ENGINEERING footer"/>
+<img src="./assets/project-footer.gif" width="100%" alt="DELIVERY ENGINEERING footer"/>
 
 </div>
