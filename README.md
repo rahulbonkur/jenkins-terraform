@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=245&section=header&text=CI%2FCD%20INFRASTRUCTURE%20PIPELINE&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=AUTOMATION%20%E2%80%A2%20DELIVERY%20%E2%80%A2%20CLOUD&descSize=13&descAlignY=60&animation=fadeIn&color=0:180d08,35:f59e0b,70:ef4444,100:facc15&stroke=f59e0b&strokeWidth=1" width="100%" alt="CI/CD INFRASTRUCTURE PIPELINE"/>
+![CONTINUOUS DELIVERY](https://img.shields.io/badge/DELIVERY%2520ENGINEERING%2520%2F%252006-B45309?style=flat-square&labelColor=111827)
 
-[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=facc15)](https://github.com/rahulbonkur/jenkins-terraform) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=f59e0b)](https://github.com/rahulbonkur)
+# Jenkins + Terraform Pipeline
+
+**PIPELINE AUTOMATION  ·  CLOUD PROVISIONING**
+
+[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/jenkins-terraform) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
 
 </div>
 
