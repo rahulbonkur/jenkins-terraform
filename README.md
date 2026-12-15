@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=CI%2FCD%20INFRASTRUCTURE%20PIPELINE&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=JENKINS%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20AWS&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="CI/CD INFRASTRUCTURE PIPELINE"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=CI%2FCD%20INFRASTRUCTURE%20PIPELINE&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=AUTOMATION%20%20%E2%80%A2%20%20DELIVERY%20%20%E2%80%A2%20%20CLOUD&descSize=14&descAlignY=58&animation=twinkling&color=0:050816,18:22d3ee,48:6366f1,78:c084fc,100:090b1a&stroke=22d3ee&strokeWidth=2" width="100%" alt="CI/CD INFRASTRUCTURE PIPELINE"/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/jenkins-terraform)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=22d3ee&center=true&vCenter=true&width=760&lines=AUTOMATION%20%20%E2%80%A2%20%20DELIVERY%20%20%E2%80%A2%20%20CLOUD" alt="Animated project tagline"/>
+
+[![GitHub](https://img.shields.io/badge/OPEN%20SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur/jenkins-terraform) [![Profile](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/rahulbonkur)
 
 </div>
 
