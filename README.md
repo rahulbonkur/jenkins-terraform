@@ -1,12 +1,8 @@
 <div align="center">
 
-![CONTINUOUS DELIVERY](https://img.shields.io/badge/DELIVERY%2520ENGINEERING%2520%2F%252006-B45309?style=flat-square&labelColor=111827)
+<img src="./assets/project-cover.svg" width="100%" alt="PIPELINE / ORCHESTRATION — DELIVERY ENGINEERING"/>
 
-# Jenkins + Terraform Pipeline
-
-**PIPELINE AUTOMATION  ·  CLOUD PROVISIONING**
-
-[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/jenkins-terraform) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
+[ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/jenkins-terraform) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
 </div>
 
@@ -85,3 +81,12 @@ terraform destroy
 
 ---
 Maintained by **Rahul Bonkur**.
+
+
+---
+
+<div align="center">
+
+<img src="./assets/project-footer.svg" width="100%" alt="DELIVERY ENGINEERING footer"/>
+
+</div>
