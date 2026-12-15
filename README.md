@@ -1,4 +1,12 @@
-# Jenkins + Terraform Infrastructure Automation
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090d1a,50:172554,100:00d9ff&text=CI%2FCD%20INFRASTRUCTURE%20PIPELINE&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=JENKINS%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20AWS&descAlignY=60&animation=fadeIn&stroke=00d9ff&strokeWidth=1" width="100%" alt="CI/CD INFRASTRUCTURE PIPELINE"/>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-rahulbonkur-0b1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur) [![Explore](https://img.shields.io/badge/EXPLORE-SOURCE%20CODE-111827?style=for-the-badge&logo=github&logoColor=00d9ff)](https://github.com/rahulbonkur/jenkins-terraform)
+
+</div>
+
+---
 
 ![Jenkins](https://img.shields.io/badge/CI%2FCD-Jenkins-D24939?logo=jenkins&logoColor=white)
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC?logo=terraform&logoColor=white)
